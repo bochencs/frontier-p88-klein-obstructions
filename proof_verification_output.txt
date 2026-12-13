@@ -1,0 +1,4 @@
+Mod-two disjoint strip class tables through multiplicity 8: PASS
+10224 ordered CMI diamonds: PASS
+8904 glide words tested; all repeat labels and fail full incidence
+Finite checks passed. See Proof.md for the unrestricted arguments.
